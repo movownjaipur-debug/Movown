@@ -1,1 +1,13 @@
 
+{
+  "id": "/Movown/",
+  "name": "Movown Jaipur",
+  "short_name": "Movown",
+  "description": "Movown Jaipur Official App",
+  "start_url": "/Movown/",
+  "scope": "/Movown/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071b16",
+  "theme_color": "#071b16"
+}
